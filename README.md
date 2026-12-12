@@ -1,7 +1,7 @@
 # Assignment 1: BMI Calculator with Routing in Node.js
 
-**Student Name:** Ваше Имя Фамилия  
-**Group:** Ваша Группа
+**Student Name:** Tagay Talgar
+**Group:** SE-2511
 
 ## Objective
 The objective of this assignment is to build a simple BMI (Body Mass Index) calculator web service using Node.js and Express with routing (`GET /` and `POST /calculate-bmi`), server-side and client-side validation, and color-coded category results.
