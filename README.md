@@ -12,11 +12,13 @@ The objective of this assignment is to build a simple BMI (Body Mass Index) calc
 
 ### Step 1: Project Initialization & Dependencies
 Initialized the Node.js project using `npm init -y` and installed Express (`npm install express`).
-![Project Setup](screenshots/setup.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bf0165a6-9f27-4596-99f2-090a6c2f0774" />
+
 
 ### Step 2: Initial Form (`GET /`)
 Created the `GET /` route that serves the clean and responsive HTML form for entering weight (kg) and height (m).
-![Initial Form](screenshots/form.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d8751dd6-0a8b-4332-9049-66a4c980dec2" />
+
 
 ### Step 3: BMI Calculation & Categories (`POST /calculate-bmi`)
 Implemented the `POST /calculate-bmi` endpoint with validation and color-coded outputs for all four BMI categories:
