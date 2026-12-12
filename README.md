@@ -22,16 +22,20 @@ Created the `GET /` route that serves the clean and responsive HTML form for ent
 Implemented the `POST /calculate-bmi` endpoint with validation and color-coded outputs for all four BMI categories:
 
 **1. Underweight (BMI < 18.5)**
-![Underweight](screenshots/underweight.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4bbcd2b6-2d42-4d50-a78d-740613ee2721" />
+
 
 **2. Normal weight (18.5 <= BMI < 24.9)**
-![Normal weight](screenshots/normal.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e2896618-c911-44fc-b43e-34b0a6953118" />
+
 
 **3. Overweight (25 <= BMI < 29.9)**
-![Overweight](screenshots/overweight.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3eb36657-884d-44bd-a298-2b7d2b93947d" />
+
 
 **4. Obese (BMI >= 30)**
-![Obese](screenshots/obese.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cdb5b39a-0d9d-4d0f-ae06-12a674d07ea5" />
+
 
 ---
 
